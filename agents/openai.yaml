@@ -1,0 +1,4 @@
+interface:
+  display_name: "第一性原理"
+  short_description: "从目标和事实出发，找出关键假设，推导不同方案并设计低成本验证"
+  default_prompt: "请用 $first-principles 帮我想清楚这个问题，找出最值得验证的假设，并给出下一步。"
